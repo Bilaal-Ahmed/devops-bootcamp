@@ -1,0 +1,40 @@
+======================================
+       DEVOPS SYSTEM HEALTH CHECK
+======================================
+Date: Thu Dec 17 07:09:36 UTC 2026
+Hostname: ip-172-31-35-103
+
+========== SYSTEM UPTIME ==========
+ 07:09:36 up  2:00,  4 users,  load average: 0.00, 0.00, 0.00
+
+========== CPU INFORMATION ==========
+CPU cores: 2
+Load average:
+0.00 0.00 0.00 1/214 2861
+
+========== MEMORY USAGE ==========
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       519Mi       6.6Gi       2.9Mi       722Mi       7.1Gi
+Swap:             0B          0B          0B
+
+========== DISK USAGE ==========
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        29G  2.3G   26G   8% /
+
+========== INODE USAGE ==========
+Filesystem      Inodes IUsed   IFree IUse% Mounted on
+/dev/root      3801088 90117 3710971    3% /
+
+========== TOP PROCESSES ==========
+    PID COMMAND         %CPU %MEM
+   2486 fwupd            0.0  0.6
+    880 ssm-agent-worke  0.0  0.3
+   2784 python3          0.0  0.2
+   2812 kworker/0:2-eve  0.0  0.0
+   2595 kworker/1:0-eve  0.0  0.0
+      1 systemd          0.0  0.1
+     34 pr/ttyS0         0.0  0.0
+    579 amazon-ssm-agen  0.0  0.2
+    222 multipathd       0.0  0.3
+
+========== HEALTH CHECK COMPLETE ==========
