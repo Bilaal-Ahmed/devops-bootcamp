@@ -51,3 +51,4 @@ Phase 1: AWS EC2 provisioning and Linux foundation.
 ## Important Note
 
 This is a hands-on DevOps learning project. The single-server architecture is intended for learning and testing, not high-availability production workloads.
+# devops-bootcamp
