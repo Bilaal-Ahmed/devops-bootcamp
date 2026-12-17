@@ -1,0 +1,2 @@
+Filesystem      Inodes IUsed   IFree IUse% Mounted on
+/dev/root      3801088 90097 3710991    3% /
